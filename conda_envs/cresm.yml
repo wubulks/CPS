@@ -1,3 +1,7 @@
+# Create this environment first, then install the local CPS command-line wrapper
+# from the CPS repository root:
+#   conda run -n cresm python -m pip install --no-build-isolation ./PrepScript/Resources/CLI
+# Do not list cresm-preprocessing-system as an index dependency: it is a local package.
 name: cresm
 channels:
   - conda-forge
